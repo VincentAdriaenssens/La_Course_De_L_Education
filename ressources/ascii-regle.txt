@@ -1,0 +1,9 @@
+Bienvenue dans La Course De l'Éducation !
+Le but du jeu est de répondre à une suite de questions sur plusieurs matières pour accéder à la case finale du plateau qui est représentée par [ # ]
+Les matières sont représentées par des lettres :
+	-H pour histoire
+	-G pour géographie
+	-A pour anglais
+	-F pour français
+Vous êtes représenté par le caractère "@".
+Bon courage !
